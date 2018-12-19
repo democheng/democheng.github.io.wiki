@@ -1,1 +1,1 @@
--[ ] using python to generate the relationship graph about paper-auther
+- [ ] using python to generate the relationship graph about paper-auther
